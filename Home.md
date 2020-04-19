@@ -77,7 +77,7 @@ To use the GIF Player as video you need two things:
 
 * **shell_exec**. A PHP function to run the ffmpeg command.
 
-Check the exclusive video wiki for more details.
+[Check the GIF as Video wiki](https://github.com/roelmagdaleno/wp-gif-player-play-and-pause/wiki/GIF-as-Video) for more details.
 
 ### What video formats does the GIF convert to?
 
