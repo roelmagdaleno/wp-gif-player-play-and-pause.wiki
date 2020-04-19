@@ -55,7 +55,7 @@ When you save and view the post, the plugin will render the GIF Player according
 
 ## Gutenberg Block
 
-You can use the GIF Player as a Gutenberg block. Check the wiki for more details.
+You can use the GIF Player as a Gutenberg block. [Check the wiki for more details](https://github.com/roelmagdaleno/wp-gif-player-play-and-pause/wiki/Gutenberg-Block).
 
 ## FAQ
 
