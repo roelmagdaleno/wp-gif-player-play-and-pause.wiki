@@ -29,7 +29,7 @@ Why videos?
 
 It is known that GIF files sizes are bigger than a video so using a video instead of a GIF file [will help your website performance](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video).
 
-Want more details about converting GIF to video? [Check the video wiki](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video).
+Want more details about converting GIF to video? [Check the video wiki](https://github.com/roelmagdaleno/wp-gif-player-play-and-pause/wiki/GIF-as-Video).
 
 ## Thumbnail Preview
 
