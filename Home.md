@@ -81,4 +81,4 @@ To use the GIF Player as video you need two things:
 
 ### What video formats does the GIF convert to?
 
-By default the plugin **converts the GIF to WebM and MP4** but you can add more using the custom filters.
+By default the plugin **converts the GIF to WebM and MP4** but you can add more [using the custom filters](https://github.com/roelmagdaleno/wp-gif-player-play-and-pause/wiki/Hooks).
