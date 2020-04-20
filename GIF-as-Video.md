@@ -47,4 +47,4 @@ By default, the WebM file will always the first one to be executed. If for some 
 
 Yes, you can.
 
-The plugin has some amazing filter hooks to change multiple behavior, check the wiki but before add a new video format you will need the ffmpeg command to run.
+The plugin has some amazing filter hooks to change multiple behavior, [check the wiki](https://github.com/roelmagdaleno/wp-gif-player-play-and-pause/wiki/Hooks) but before add a new video format you will need the ffmpeg command to run.
