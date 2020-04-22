@@ -3,6 +3,9 @@ The plugin has some useful filter hooks if you need to customize some default be
 * [wp_gp_pp_attachment_size](#wp_gp_pp_attachment_size)
 * [wp_gp_pp_video_types_and_commands](#wp_gp_pp_video_types_and_commands)
 * [wp_gp_pp_video_mime_types](#wp_gp_pp_video_mime_types)
+* [wp_gp_pp_gif_css_classes](#wp_gp_pp_gif_css_classes)
+* [wp_gp_pp_canvas_css_classes](#wp_gp_pp_canvas_css_classes)
+* [wp_gp_pp_video_css_classes](#wp_gp_pp_video_css_classes)
 
 ### `wp_gp_pp_attachment_size`
 
@@ -94,5 +97,86 @@ function wp_gp_pp_add_new_mime_types( $mime_types ) {
    $mime_types[] = 'video/avi';
 
    return $mime_types;
+}
+```
+
+### `wp_gp_pp_gif_css_classes`
+
+**Description**:
+
+Change the CSS classes for the current GIF asset for GIF player method. This is recommended if you're trying to avoid Lazy Load for the GIF player.
+
+**Default**:
+
+```
+$default = array( 'wp-gp-pp-gif' );
+apply_filters( 'wp_gp_pp_gif_css_classes', $default );
+```
+
+**Type**: Array
+
+**Example**:
+
+```
+add_filter( 'wp_gp_pp_gif_css_classes', 'wp_gp_pp_update_gif_css_classes' );
+
+function wp_gp_pp_update_gif_css_classes( $css_classes ) {
+   $css_classes[] = 'skip-lazy';
+
+   return $css_classes;
+}
+```
+
+### `wp_gp_pp_canvas_css_classes`
+
+**Description**:
+
+Change the CSS classes for the current GIF asset for Canvas player method. This is recommended if you're trying to avoid Lazy Load for the GIF player.
+
+**Default**:
+
+```
+$default = array( 'wp-gp-pp-gif-canvas-player' );
+apply_filters( 'wp_gp_pp_canvas_css_classes', $default );
+```
+
+**Type**: Array
+
+**Example**:
+
+```
+add_filter( 'wp_gp_pp_canvas_css_classes', 'wp_gp_pp_update_canvas_css_classes' );
+
+function wp_gp_pp_update_canvas_css_classes( $css_classes ) {
+   $css_classes[] = 'skip-lazy';
+
+   return $css_classes;
+}
+```
+
+### `wp_gp_pp_video_css_classes`
+
+**Description**:
+
+Change the CSS classes for the current GIF asset for Video player method. This is recommended if you're trying to avoid Lazy Load for the GIF player.
+
+**Default**:
+
+```
+$default = array( 'wp-gp-pp-video-player' );
+apply_filters( 'wp_gp_pp_video_css_classes', $default );
+```
+
+**Type**: Array
+
+**Example**:
+
+```
+add_filter( 'wp_gp_pp_video_css_classes', 'wp_gp_pp_update_video_css_classes' );
+
+function wp_gp_pp_update_video_css_classes( $css_classes ) {
+   $css_classes[] = 'skip-lazy';
+
+   return $css_classes;
 }
 ```
